@@ -29,6 +29,9 @@ Ao contrário de métodos baseados em aprendizado iterativo ou matrizes de covar
 - **Robustez em Produção:** Proteção nativa contra vetores nulos (energia zero), entradas inválidas (`NaN`, `Inf`) e validação de dimensões.
 - **Suporte Multiquadro:** Aceita matrizes `np.ndarray`, `torch.Tensor` (PyTorch) e `pd.DataFrame` / `pd.Series` (Pandas) nativamente.
 - **Sem Necessidade de Treino (*Training-Free*):** Funciona sem requerer dados de ajuste prévio ou etapas pesadas de treino.
+Para instalar
+
+!pip install highdimensionsmap
 
 ### Exemplos de Uso
 
@@ -118,6 +121,10 @@ X_rec = compressor.decompress(compressed_data)
 # Clone o repositório / Clone the repository
 git clone [https://github.com/reinhardtmarta/hdm.git](https://github.com/reinhardtmarta/hdm.git)
 cd hdm
+
+or 
+
+!pip install highdimensionsmap 
 
 # Instalação local em modo editável / Local editable installation
 pip install -e .
