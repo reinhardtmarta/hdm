@@ -21,6 +21,11 @@ htmlcov/
 venv/
 ENV/
 env/
+.venv/
+
+# Environment variables & secrets (importante para o MLH)
+.env
+.env.*
 
 # IDE
 .vscode/
